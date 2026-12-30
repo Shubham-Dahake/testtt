@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Pull') {
             steps {
-                git branch: 'main', url: 'https://github.com/Shubham-Dahake/CloudTranslator'
+                git branch: 'main', url: 'https://github.com/Shubham-Dahake/testtt'
             }
         }
         stage('Test') {
