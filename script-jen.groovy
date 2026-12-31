@@ -19,3 +19,8 @@ pipeline {
         }
     }
 }
+sudo apt install nginx -y
+sudo systemctl start nginx
+sudo systemctl enable nginx
+sudo systemctl status nginx 
+sudo cp /var/lib/jenkins/workspace/testing/index.html /var/www/html/
