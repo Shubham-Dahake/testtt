@@ -18,9 +18,6 @@ pipeline {
         stage('Deploy') {
             steps {
                 sh '''
-                    sudo apt install nginx -y
-                    sudo systemctl start nginx
-                    sudo systemctl enable nginx
                     sudo cp /var/lib/jenkins/workspace/testing/index.html /var/www/html/
                 '''
             }
