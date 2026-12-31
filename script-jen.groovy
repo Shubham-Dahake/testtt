@@ -18,7 +18,7 @@ pipeline {
         stage('Deploy') {
             steps {
                 sh '''
-                    sudo cp /var/lib/jenkins/workspace/testing/index.html /var/www/html/
+                    cp /var/lib/jenkins/workspace/testing/index.html /var/www/html/
                 '''
             }
         }
